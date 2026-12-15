@@ -1,9 +1,7 @@
 // GANTI data anggota di bawah ini dengan data kelompok kamu
 const ANGGOTA = [
-  { nama: "Nama Anggota 1", nim: "1301230001", peran: "Front-end" },
-  { nama: "Nama Anggota 2", nim: "1301230002", peran: "Desain UI" },
-  { nama: "Nama Anggota 3", nim: "1301230003", peran: "Dokumentasi" },
-  { nama: "Nama Anggota 4", nim: "1301230004", peran: "Deployment" }
+  { nama: "Sultan Arrose", nim: "21102300", peran: "Front-end" },
+  { nama: "Erlina Dwi", nim: "103112430229", peran: "Desain UI" }
 ];
 const box = document.getElementById("members");
 if (box) {
